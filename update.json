@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "research-map@peytonflanagan": {
+      "updates": [
+        {
+          "version": "0.1.0-alpha.16",
+          "update_link": "https://raw.githubusercontent.com/peytonflanagan2005-create/zotero-research-map-releases/main/Research-Map-0.1.0-alpha.16.xpi",
+          "update_hash": "sha256:abc5de65c0f65b87c28555756d6323754929b443c8785e28034aa162f2a8bf13",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0",
+              "strict_max_version": "10.0.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
