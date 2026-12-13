@@ -3,9 +3,9 @@
     "quote-to-word@peytonflanagan": {
       "updates": [
         {
-          "version": "0.2.3",
-          "update_link": "https://raw.githubusercontent.com/peytonflanagan2005-create/zotero-research-map-releases/main/Quote-to-Word-0.2.3.xpi",
-          "update_hash": "sha256:adabdc2103a70344c85b04ae9bd0a56d5646ffc5ba7227a5e968141040de8be1",
+          "version": "0.2.4",
+          "update_link": "https://raw.githubusercontent.com/peytonflanagan2005-create/zotero-research-map-releases/main/Quote-to-Word-0.2.4.xpi",
+          "update_hash": "sha256:a0b82cf5b2d330dfe0908f12825d31a68f649f31496edd3f55f5d900a61522c1",
           "applications": {
             "zotero": {
               "strict_min_version": "7.0",
