@@ -3,9 +3,9 @@
     "research-map@peytonflanagan": {
       "updates": [
         {
-          "version": "0.1.0-alpha.23",
-          "update_link": "https://raw.githubusercontent.com/peytonflanagan2005-create/zotero-research-map-releases/main/Research-Map-0.1.0-alpha.23.xpi",
-          "update_hash": "sha256:567ad5625f324958b38ea7e1ca69480a5f81edf0c1578ac61254f686c9c0efc5",
+          "version": "0.1.0-alpha.24",
+          "update_link": "https://raw.githubusercontent.com/peytonflanagan2005-create/zotero-research-map-releases/main/Research-Map-0.1.0-alpha.24.xpi",
+          "update_hash": "sha256:c088eeceb04c96de0ada13dccf1d216773809fe77a04c5d77e75b7bb2fb3b339",
           "applications": {
             "zotero": {
               "strict_min_version": "10.0",
