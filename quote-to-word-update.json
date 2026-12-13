@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "quote-to-word@peytonflanagan": {
+      "updates": [
+        {
+          "version": "0.1.2",
+          "update_link": "https://raw.githubusercontent.com/peytonflanagan2005-create/zotero-research-map-releases/main/Quote-to-Word-0.1.2.xpi",
+          "update_hash": "sha256:e5694a728ab678726cb5d8db57ac58cbe9deb0497219668320fe58d0f870531f",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "7.0",
+              "strict_max_version": "10.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
